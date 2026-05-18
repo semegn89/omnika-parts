@@ -88,10 +88,10 @@ export default function TermsPage() {
           <p>
             Questions about these Terms:{" "}
             <a
-              href="mailto:sales@omnika.parts"
+              href="mailto:omnikasrl@gmail.com"
               className="text-sky-400 hover:underline"
             >
-              sales@omnika.parts
+              omnikasrl@gmail.com
             </a>
             .
           </p>

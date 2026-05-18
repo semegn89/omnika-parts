@@ -109,10 +109,10 @@ export default function PrivacyPage() {
             may also lodge a complaint with your supervisory authority. Contact us
             at{" "}
             <a
-              href="mailto:sales@omnika.parts"
+              href="mailto:omnikasrl@gmail.com"
               className="text-sky-400 hover:underline"
             >
-              sales@omnika.parts
+              omnikasrl@gmail.com
             </a>{" "}
             to exercise your rights.
           </p>

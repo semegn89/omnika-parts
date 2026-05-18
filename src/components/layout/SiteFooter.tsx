@@ -56,20 +56,20 @@ export function SiteFooter() {
             <ul className="space-y-2 text-sm text-zinc-400">
               <li>
                 <a
-                  href="mailto:sales@omnika.parts"
+                  href="mailto:omnikasrl@gmail.com"
                   className="transition hover:text-sky-300"
                 >
-                  sales@omnika.parts
+                  omnikasrl@gmail.com
                 </a>
               </li>
               <li>
-                <a href="tel:+48211234567" className="transition hover:text-sky-300">
-                  +48 21 123 45 67
+                <a href="tel:+48734974953" className="transition hover:text-sky-300">
+                  +48 734 974 953
                 </a>
               </li>
               <li>
                 <a
-                  href="https://wa.me/48211234567"
+                  href="https://wa.me/48734974953"
                   target="_blank"
                   rel="noreferrer"
                   className="transition hover:text-sky-300"

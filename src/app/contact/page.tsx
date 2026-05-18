@@ -31,10 +31,10 @@ export default function ContactPage() {
                   Email
                 </span>
                 <a
-                  href="mailto:sales@omnika.parts"
+                  href="mailto:omnikasrl@gmail.com"
                   className="mt-1 inline-block transition hover:text-sky-300 hover:drop-shadow-[0_0_10px_rgba(56,189,248,0.35)]"
                 >
-                  sales@omnika.parts
+                  omnikasrl@gmail.com
                 </a>
               </li>
               <li>
@@ -42,10 +42,10 @@ export default function ContactPage() {
                   Phone
                 </span>
                 <a
-                  href="tel:+48211234567"
+                  href="tel:+48734974953"
                   className="mt-1 inline-block transition hover:text-sky-300"
                 >
-                  +48 21 123 45 67
+                  +48 734 974 953
                 </a>
               </li>
               <li>
@@ -53,7 +53,7 @@ export default function ContactPage() {
                   WhatsApp
                 </span>
                 <a
-                  href="https://wa.me/48211234567"
+                  href="https://wa.me/48734974953"
                   target="_blank"
                   rel="noreferrer"
                   className="mt-1 inline-block transition hover:text-sky-300"
